@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"ec646d5a7c940a55","x":-114,"y":-174,"width":250,"height":60,"type":"text","text":"工作区（你的文件）"},
+		{"id":"584706ccb6ab7b25","x":205,"y":-174,"width":250,"height":60,"type":"text","text":"git add"},
+		{"id":"dde79ce8d7af5b4e","x":502,"y":-174,"width":250,"height":60,"type":"text","text":"暂存区（.git\\index）"},
+		{"id":"6b772105708b25fe","x":834,"y":-174,"width":250,"height":60,"type":"text","text":"git commit"},
+		{"id":"961b3bec46b3e6f2","x":1152,"y":-174,"width":250,"height":60,"type":"text","text":"提交对象（commit->tree->blob）"},
+		{"id":"48eede16e6dc9b26","x":1152,"y":-29,"width":250,"height":60,"type":"text","text":"分支指针 main --> HEAD"}
+	],
+	"edges":[
+		{"id":"bdfa3ed7f5382b07","fromNode":"ec646d5a7c940a55","fromSide":"right","toNode":"584706ccb6ab7b25","toSide":"left"},
+		{"id":"9d94ce54e0d33993","fromNode":"584706ccb6ab7b25","fromSide":"right","toNode":"dde79ce8d7af5b4e","toSide":"left"},
+		{"id":"7d843d8dbe9c1f19","fromNode":"dde79ce8d7af5b4e","fromSide":"right","toNode":"6b772105708b25fe","toSide":"left"},
+		{"id":"93e6ab10142f2523","fromNode":"6b772105708b25fe","fromSide":"right","toNode":"961b3bec46b3e6f2","toSide":"left"},
+		{"id":"74a6cdf0226c1b97","fromNode":"961b3bec46b3e6f2","fromSide":"bottom","toNode":"48eede16e6dc9b26","toSide":"top"},
+		{"id":"79b874c90f7e1220","fromNode":"48eede16e6dc9b26","fromSide":"top","toNode":"961b3bec46b3e6f2","toSide":"bottom"}
+	]
+}
