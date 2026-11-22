@@ -74,7 +74,7 @@
 		{"id":"714fbdcac9483132","type":"text","text":"添加别名，以后使用该功能就可以用别名代替","x":1019,"y":-1104,"width":250,"height":60},
 		{"id":"bd9e19be327aec9f","type":"text","text":"git restore 文件名","x":-1029,"y":1217,"width":250,"height":60,"color":"1"},
 		{"id":"3d1722ee9feba425","type":"text","text":"新版用法","x":-1279,"y":1146,"width":250,"height":60},
-		{"id":"55368095bbf75e41","x":-776,"y":-1516,"width":400,"height":400,"type":"file","file":"Git对象模型.canvas"}
+		{"id":"55368095bbf75e41","type":"file","file":"Git对象模型.canvas","x":-776,"y":-1516,"width":400,"height":400}
 	],
 	"edges":[
 		{"id":"2531db1312f745d0","fromNode":"6eaf93eeb2c78455","fromSide":"bottom","toNode":"11a8efb19f576fda","toSide":"top"},
